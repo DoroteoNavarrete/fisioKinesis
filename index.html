@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FisioKinesis - Clínica de Fisioterapia en Punta del Este</title>
+    <meta name="description" content="FisioKinesis - Clínica de fisioterapia individualizada en Punta del Este. Rehabilitación, terapia manual, Pilates terapéutico y más. Lic. Trixy Miranda Russomando.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ======================== NAVBAR ======================== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#inicio" class="nav-logo">
+                <img src="img/logo.png" alt="FisioKinesis Logo">
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ======================== HERO ======================== -->
+    <section class="hero" id="inicio">
+        <div class="hero-content reveal">
+            <span class="hero-badge">Clínica de Fisioterapia · Punta del Este</span>
+            <h1>Fisio<span>Kinesis</span></h1>
+            <p class="hero-slogan">Tu movimiento, nuestra pasión.<br>Recuperá tu bienestar.</p>
+            <p class="hero-desc">Clínica de fisioterapia individualizada, enfocada en potenciar o recuperar tus funcionalidades y habilidades y desarrollar la percepción corporal.</p>
+            <a href="#contacto" class="btn-primary">Reservá tu consulta</a>
+        </div>
+        <div class="hero-image reveal">
+            <img src="img/487099642_1042645641216937_2353190205454916753_n-removebg-preview.png" alt="FisioKinesis Fisioterapia">
+        </div>
+    </section>
+
+    <!-- ======================== SERVICIOS ======================== -->
+    <section class="section" id="servicios">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Nuestros Servicios</h2>
+                <p>Tratamientos personalizados para cada etapa de tu recuperación</p>
+            </div>
+            <div class="services-grid">
+
+                <div class="service-card reveal" data-service="rehabilitacion">
+                    <div class="service-icon"><i class="fa-solid fa-person-walking"></i></div>
+                    <h3>Rehabilitación y prevención de lesiones</h3>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+                <div class="service-card reveal" data-service="percepcion">
+                    <div class="service-icon"><i class="fa-solid fa-brain"></i></div>
+                    <h3>Percepción corporal</h3>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+                <div class="service-card reveal" data-service="terapia">
+                    <div class="service-icon"><i class="fa-solid fa-hands"></i></div>
+                    <h3>Terapia manual</h3>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+                <div class="service-card reveal" data-service="ejercicio">
+                    <div class="service-icon"><i class="fa-solid fa-dumbbell"></i></div>
+                    <h3>Ejercicio terapéutico</h3>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+                <div class="service-card reveal" data-service="pilates">
+                    <div class="service-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <h3>Clases de Fisioterapia y Pilates</h3>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+                <div class="service-card reveal" data-service="domicilio">
+                    <div class="service-icon"><i class="fa-solid fa-house-medical"></i></div>
+                    <h3>Fisioterapia a domicilio</h3>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== MODALS SERVICIOS ======================== -->
+    <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true">
+        <div class="modal" id="modal">
+            <button class="modal-close" id="modalClose" aria-label="Cerrar">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-icon" id="modalIcon"></div>
+            <h3 id="modalTitle"></h3>
+            <p id="modalDesc"></p>
+            <a href="#contacto" class="btn-primary" id="modalCTA">Consultá con nosotros</a>
+        </div>
+    </div>
+
+    <!-- ======================== NOSOTROS ======================== -->
+    <section class="section section-alt" id="nosotros">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Sobre Mí</h2>
+                <p>Lic. en Fisioterapia con abordaje integral</p>
+            </div>
+
+            <div class="about-content reveal">
+                <div class="about-avatar">
+                    <span class="avatar-initial">T</span>
+                </div>
+                <div class="about-info">
+                    <h3>Trixy Miranda Russomando</h3>
+                    <span class="about-role">Licenciada en Fisioterapia</span>
+                    <p class="about-bio">
+                        Soy Trixy Miranda Russomando, Licenciada en Fisioterapia, con más de 9 años de experiencia clínica acompañando procesos de rehabilitación, prevención y bienestar. Desde 2018 trabajo de forma independiente, lo que me ha permitido desarrollar un enfoque centrado en la persona, en sus objetivos y en su forma única de moverse.
+                    </p>
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <div class="detail-item-header">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                                <strong>Formación</strong>
+                            </div>
+                            <p>Método Perfetti (rehabilitación neurocognitiva del movimiento), terapia manual, Pilates terapéutico, exploración somática y ejercicio terapéutico durante el embarazo. Actualmente cursando posgrado en Osteopatía.</p>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-item-header">
+                                <i class="fa-solid fa-user-group"></i>
+                                <strong>¿A quién acompaño?</strong>
+                            </div>
+                            <p>Personas con dolor persistente, lesiones neuro-músculo-esqueléticas, limitaciones de movimiento, en procesos de rehabilitación postoperatoria, con patologías neurológicas o que buscan prevenir lesiones, mejorar el rendimiento o reconectar con su cuerpo. También acompaño a personas mayores y en procesos de recuperación funcional.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GOOGLE RATING -->
+            <div class="google-rating reveal">
+                <div class="rating-badge">
+                    <i class="fa-brands fa-google"></i>
+                    <div class="rating-info">
+                        <div class="rating-stars">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-number">5.0</span>
+                        </div>
+                        <span class="rating-count">23 opiniones en Google</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RESEÑAS -->
+            <div class="reviews-section reveal">
+                <h3 class="reviews-title">Lo que dicen mis pacientes</h3>
+                <div class="carousel">
+                    <button class="carousel-btn" id="prevBtn" aria-label="Anterior">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <div class="carousel-track-wrap">
+                        <div class="carousel-track" id="carouselTrack">
+                            
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">L</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Lucrecia Lopez</span>
+                                        <div class="stars">★★★★★</div>
+                                    </div>
+                                </div>
+                                <p>"Tuve una excelente experiencia en Fisiokinesis. Consulté por un fuerte dolor lumbar que venía padeciendo hacía tiempo a pesar de tomar medicación. Luego de una muy completa evaluación comencé a realizar sesiones de terapia manual en conjunto con diferentes ejercicios. En pocos meses el dolor bajó notoriamente y los efectos se han mantenido en tiempo, de verdad un antes y un después en mi vida. Recomiendo mucho ésta clínica y a la Licenciada Trixy Miranda!"</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">M</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Mahuer Cardogra</span>
+                                        <div class="stars">★★★★★</div>
+                                    </div>
+                                </div>
+                                <p>"Excelente atención de parte de la Lic. Trixi. Llegué a la Clínica sin poder caminar ni apoyar el pie izquierdo y gran inflamación de rodilla debido a sinovitis. Gracias al tratamiento realizado se logró aliviar el dolor y lograr la movilidad correspondiente. Asimismo se trabajó sobre la estabilidad y en la recuperación de masa muscular."</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">G</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Gabriela Britos</span>
+                                        <div class="stars">★★★★★</div>
+                                    </div>
+                                </div>
+                                <p>"Mi experiencia en Fisiokinesis ha sido excelente, Trixy diseña clases tanto personalizadas como grupales dependiendo de tus necesidades específicas. Muy recomendable!"</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">M</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Maria Gabriela Ringuelet</span>
+                                        <div class="stars">★★★★★</div>
+                                    </div>
+                                </div>
+                                <p>"Trixy me está acompañando en mi recuperación desde hace un tiempo. Siento mi cuerpo distinto, con mayor apoyo y más movilidad. Pero sobre todo recuperé la percepción de mi cuerpo. En la medida que avanzamos, me propone siempre cosas nuevas y los avances se notan. Me gusta su método, su profesionalidad, su empatía y pasión por lo que hace."</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">A</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Agustín</span>
+                                        <div class="stars">★★★★★</div>
+                                    </div>
+                                </div>
+                                <p>"Excelente experiencia. Bajo la supervisión de Trixy pude sobreponerme a distintas dolencias (pubalgia, desgarros, tendinosis, fascitis plantar, contracturas) que nunca creí poder superar. Recomendable al 100x100. Hoy practico deporte y puedo asistir de manera regular gracias a su ayuda."</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">L</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Lía Lopez</span>
+                                        <div class="stars">★★★★★</div>
+                                    </div>
+                                </div>
+                                <p>"Excelente profesional. Su enfoque en la conciencia corporal marca una gran diferencia en cada sesión. Escucha, observa y adapta cada ejercicio para que el cuerpo trabaje de manera segura y eficiente. 100% recomendable."</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">M</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Marta Mariel Garcia</span>
+                                        <div class="stars">★★★★★</div>
+                                    </div>
+                                </div>
+                                <p>"La verdad excelente su trabajo. Mi marido tiene esclerosis múltiple y con unas pocas terapias lo ayudó a usar una de sus manos que ya no la movía, lo enseñó a sostenerse parado que no lo hacía. La verdad que gracias, muchas gracias."</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">C</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Cristina Riffran</span>
+                                        <div class="stars">★★★★★</div>
+                                    </div>
+                                </div>
+                                <p>"Super recomiendo. Sus clases tienen el poder paso a paso de la recuperación, sanación, de transformación y lo que antes era desmotivación es ahora satisfacción de sentir el cambio real. Gracias Trixi."</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">C</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Cristina Ferolla</span>
+                                        <div class="stars">★★★★★</div>
+                                    </div>
+                                </div>
+                                <p>"Fisiokinesis es una clínica atendida por una fisioterapeuta Trixy con muy buena formación profesional y con un trato y una calidez humana excelente. Yo estoy operada de prótesis de ambas rodillas y Trixy fue fundamental en mi rehabilitación postoperatoria. Muy recomendable."</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">E</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Elias Haboush</span>
+                                        <div class="stars">★★★★★</div>
+                                    </div>
+                                </div>
+                                <p>"Excelente atención y servicio muy profesional, fui sin poder mover mi cuello y mucho dolor de espalda pero Trixi en unas sesiones me dejó como nuevo! Muy recomendable."</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">A</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Ana González Olascuaga</span>
+                                        <div class="stars">★★★★★</div>
+                                    </div>
+                                </div>
+                                <p>"Excelente experiencia. Buscaba un lugar donde hacer pilates con supervisión de fisioterapeuta y lo encontré, eso en mí tuvo un resultado sin duda positivo, en una mejor postura y sin dolor de espalda... un acierto, absolutamente recomendable!"</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">M</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Marianoel Flain</span>
+                                        <div class="stars">★★★★★</div>
+                                    </div>
+                                </div>
+                                <p>"Atenta, delicada, precisa y muy respetuosa! Me atendí varias lesiones de distinto tipo en los últimos años. Fisio de confianza para toda la vida!"</p>
+                            </div>
+
+                        </div>
+                    </div>
+                    <button class="carousel-btn" id="nextBtn" aria-label="Siguiente">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+                <div class="carousel-dots" id="carouselDots"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ======================== CONTACTO ======================== -->
+    <section class="section" id="contacto">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Contacto</h2>
+                <p>Elegí cómo preferís comunicarte conmigo</p>
+            </div>
+
+            <div class="contact-cards reveal">
+                <a href="tel:093890757" class="contact-card">
+                    <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                    <span class="contact-label">Llamar</span>
+                    <span class="contact-value">093 890 757</span>
+                    <span class="contact-btn">Llamar ahora</span>
+                </a>
+                <a href="https://wa.me/59893890757" target="_blank" rel="noopener noreferrer" class="contact-card whatsapp">
+                    <div class="contact-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                    <span class="contact-label">WhatsApp</span>
+                    <span class="contact-value">093 890 757</span>
+                    <span class="contact-btn">Escribir</span>
+                </a>
+                <a href="mailto:fisiokinesisuruguay@gmail.com" class="contact-card email">
+                    <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                    <span class="contact-label">Email</span>
+                    <span class="contact-value">fisiokinesisuruguay@gmail.com</span>
+                    <span class="contact-btn">Enviar email</span>
+                </a>
+                <a href="https://www.instagram.com/fisiokinesisuruguay/" target="_blank" rel="noopener noreferrer" class="contact-card instagram">
+                    <div class="contact-icon"><i class="fa-brands fa-instagram"></i></div>
+                    <span class="contact-label">Instagram</span>
+                    <span class="contact-value">@fisiokinesisuruguay</span>
+                    <span class="contact-btn">Seguir</span>
+                </a>
+                <a href="https://www.facebook.com/fisiokinesisuruguay" target="_blank" rel="noopener noreferrer" class="contact-card facebook">
+                    <div class="contact-icon"><i class="fa-brands fa-facebook"></i></div>
+                    <span class="contact-label">Facebook</span>
+                    <span class="contact-value">FisioKinesis Uruguay</span>
+                    <span class="contact-btn">Visitar</span>
+                </a>
+            </div>
+
+            <div class="map-wrap reveal">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3271.8967!2d-54.9425!3d-34.9547!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9575055f24a9b4df%3A0x3182a4ff4a364021!2sFisioKinesis%20Punta%20del%20Este!5e0!3m2!1ses!2suy!4v1710000000000!5m2!1ses!2suy"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Ubicación FisioKinesis - Punta del Este">
+                </iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <img src="img/logo.png" alt="FisioKinesis" class="footer-logo">
+                <div class="footer-brand-text">
+                    <span class="footer-name">FisioKinesis</span>
+                    <span class="footer-slogan">Tu movimiento, nuestra pasión</span>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contacto</h4>
+                <p><i class="fa-solid fa-phone"></i> <a href="tel:093890757">093 890 757</a></p>
+                <p><i class="fa-solid fa-envelope"></i> <a href="mailto:fisiokinesisuruguay@gmail.com">fisiokinesisuruguay@gmail.com</a></p>
+                <p><i class="fa-solid fa-location-dot"></i> Punta del Este, Uruguay</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 FisioKinesis — Clínica de Fisioterapia. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- ======================== WHATSAPP FLOAT BUTTON ======================== -->
+    <a href="https://wa.me/59893890757" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Contactar por WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
